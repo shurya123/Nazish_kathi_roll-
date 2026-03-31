@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nazish Kathi Roll</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#0f0f0f;
+  color:white;
+  scroll-behavior:smooth;
+}
+
+/* NAV */
+header{
+  position:sticky;
+  top:0;
+  background:rgba(0,0,0,0.85);
+  backdrop-filter:blur(10px);
+  display:flex;
+  justify-content:space-between;
+  padding:15px 20px;
+  z-index:1000;
+}
+
+nav a{
+  margin:0 10px;
+  color:white;
+  text-decoration:none;
+  font-size:14px;
+}
+
+nav a:hover{color:#ff3c3c;}
+
+/* HERO */
+.hero{
+  height:90vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+  url('https://images.unsplash.com/photo-1604908813158-0f6f3c3d6b62');
+  background-size:cover;
+}
+
+.hero h1{font-size:45px;color:#ffc107;}
+.hero p{margin:10px 0;}
+
+.hero button{
+  padding:12px 25px;
+  background:#ff3c3c;
+  border:none;
+  border-radius:30px;
+  color:white;
+}
+
+/* SECTION */
+.section-title{
+  text-align:center;
+  margin:60px 0 20px;
+  color:#ff3c3c;
+}
+
+/* MENU BOX */
+.menu-box{
+  width:90%;
+  max-width:800px;
+  margin:20px auto;
+  padding:20px;
+  border-radius:15px;
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(10px);
+  box-shadow:0 0 20px rgba(255,60,60,0.2);
+  transition:0.3s;
+}
+
+.menu-box:hover{
+  transform:translateY(-5px);
+  box-shadow:0 0 30px rgba(255,60,60,0.5);
+}
+
+.menu-box h3{
+  color:#ffc107;
+  border-bottom:2px solid #ff3c3c;
+}
+
+.menu-box strong{
+  color:#ff3c3c;
+  display:block;
+  margin-top:15px;
+}
+
+.menu-box p{
+  display:flex;
+  justify-content:space-between;
+  border-bottom:1px dashed #444;
+  padding:6px 0;
+  font-size:14px;
+}
+
+/* WHATSAPP */
+.whatsapp{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25D366;
+  padding:15px;
+  border-radius:50%;
+  color:white;
+  text-decoration:none;
+  font-size:18px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>🔥 Nazish Kathi Roll</h2>
+<nav>
+<a href="#momos">Momos</a>
+<a href="#burgers">Burgers</a>
+<a href="#tandoori">Tandoori</a>
+<a href="#rolls">Rolls</a>
+<a href="#biryani">Biryani</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Best Rolls & Momos 🌯</h1>
+<p>Fresh | Tasty | Affordable</p>
+<button onclick="window.location.href='https://wa.me/919811483672'">Order Now</button>
+</section>
+
+<!-- MOMOS -->
+<h2 class="section-title" id="momos">🥟 Momos</h2>
+<div class="menu-box">
+
+<strong>Chicken Momos</strong>
+<p><span>Steam</span><span>₹120 / ₹240</span></p>
+<p><span>Tandoori</span><span>₹120 / ₹230</span></p>
+<p><span>Afghani</span><span>₹130 / ₹240</span></p>
+<p><span>Gravy</span><span>₹130 / ₹240</span></p>
+<p><span>Fried</span><span>₹130 / ₹230</span></p>
+<p><span>Kurkure</span><span>₹130 / ₹240</span></p>
+<p><span>Achari</span><span>₹130 / ₹230</span></p>
+<p><span>Chilli</span><span>₹140 / ₹230</span></p>
+<p><span>Butter</span><span>₹140 / ₹240</span></p>
+<p><span>Peri Peri</span><span>₹130 / ₹230</span></p>
+
+<strong>Paneer Momos</strong>
+<p><span>Steam</span><span>₹120 / ₹210</span></p>
+<p><span>Tandoori</span><span>₹120 / ₹210</span></p>
+<p><span>Afghani</span><span>₹130 / ₹240</span></p>
+<p><span>Gravy</span><span>₹130 / ₹240</span></p>
+<p><span>Fried</span><span>₹130 / ₹230</span></p>
+<p><span>Kurkure</span><span>₹130 / ₹230</span></p>
+<p><span>Achari</span><span>₹130 / ₹230</span></p>
+<p><span>Chilli</span><span>₹140 / ₹240</span></p>
+<p><span>Butter</span><span>₹140 / ₹240</span></p>
+<p><span>Peri Peri</span><span>₹130 / ₹230</span></p>
+
+<strong>Veg Momos</strong>
+<p><span>Steam</span><span>₹110 / ₹180</span></p>
+<p><span>Tandoori</span><span>₹110 / ₹180</span></p>
+<p><span>Afghani</span><span>₹120 / ₹200</span></p>
+<p><span>Gravy</span><span>₹130 / ₹200</span></p>
+<p><span>Fried</span><span>₹110 / ₹180</span></p>
+<p><span>Kurkure</span><span>₹120 / ₹200</span></p>
+<p><span>Achari</span><span>₹120 / ₹180</span></p>
+<p><span>Chilli</span><span>₹120 / ₹200</span></p>
+<p><span>Butter</span><span>₹130 / ₹220</span></p>
+<p><span>Peri Peri</span><span>₹110 / ₹200</span></p>
+
+<strong>Mutton Momos</strong>
+<p><span>Tandoori</span><span>₹200 / ₹350</span></p>
+<p><span>Afghani</span><span>₹220 / ₹380</span></p>
+<p><span>Gravy</span><span>₹220 / ₹380</span></p>
+<p><span>Kurkure</span><span>₹220 / ₹380</span></p>
+<p><span>Chilli</span><span>₹200 / ₹350</span></p>
+
+</div>
+
+<!-- BURGERS -->
+<h2 class="section-title" id="burgers">🍔 Burgers</h2>
+<div class="menu-box">
+
+<strong>Non-Veg Burgers</strong>
+<p><span>Egg Burger</span><span>₹70</span></p>
+<p><span>Chicken Burger</span><span>₹80</span></p>
+<p><span>Chicken Kabab Burger</span><span>₹80</span></p>
+<p><span>Double Tikki Chicken Burger</span><span>₹120</span></p>
+<p><span>Chicken Cheese Burger</span><span>₹90</span></p>
+<p><span>Mutton Kabab Burger</span><span>₹90</span></p>
+<p><span>Tandoori Chicken Burger</span><span>₹90</span></p>
+<p><span>Chicken Tikka Burger</span><span>₹130</span></p>
+<p><span>Chicken Malai Tikka Burger</span><span>₹130</span></p>
+<p><span>Egg Chicken Burger</span><span>₹130</span></p>
+
+<strong>Veg Burgers</strong>
+<p><span>Aloo Tikki Burger</span><span>₹70</span></p>
+<p><span>Cheese Burger</span><span>₹80</span></p>
+<p><span>Double Tikki Burger</span><span>₹110</span></p>
+<p><span>Spicy Burger</span><span>₹80</span></p>
+<p><span>Tandoori Burger</span><span>₹80</span></p>
+<p><span>Vegetable Tikki Burger</span><span>₹80</span></p>
+<p><span>Egg Veg Burger</span><span>₹130</span></p>
+
+</div>
+
+<!-- TANDOORI -->
+<h2 class="section-title" id="tandoori">🍗 Tandoori Specials</h2>
+<div class="menu-box">
+
+<p><span>Tandoori Chicken</span><span>₹250 / ₹460</span></p>
+<p><span>Afghani Chicken</span><span>₹300 / ₹520</span></p>
+<p><span>Chicken Pudina</span><span>₹300 / ₹460</span></p>
+<p><span>Chicken Tikka</span><span>₹200 / ₹350</span></p>
+<p><span>Chicken Seekh Kabab</span><span>₹170 / ₹180</span></p>
+<p><span>Mutton Seekh Kabab</span><span>₹170 / ₹180</span></p>
+<p><span>Lashani Kabab</span><span>₹180 / ₹380</span></p>
+<p><span>Chicken Malai Tikka</span><span>₹200 / ₹380</span></p>
+
+<strong>Chaap & Paneer</strong>
+<p><span>Afghani Chaap</span><span>₹180 / ₹300</span></p>
+<p><span>Malai Chaap</span><span>₹180 / ₹300</span></p>
+<p><span>Soya Tikka</span><span>₹180 / ₹300</span></p>
+<p><span>Haryali Chaap</span><span>₹180 / ₹300</span></p>
+<p><span>Achari Chaap</span><span>₹180 / ₹300</span></p>
+<p><span>Paneer Tikka</span><span>₹300</span></p>
+<p><span>Paneer Malai Tikka</span><span>₹340</span></p>
+<p><span>Mushroom Tikka</span><span>₹300</span></p>
+<p><span>Pudina Paneer Tikka</span><span>₹300</span></p>
+
+</div>
+
+<!-- ROLLS -->
+<h2 class="section-title" id="rolls">🌯 Rolls</h2>
+<div class="menu-box">
+
+<p><span>Mutton Egg Keema Roll</span><span>₹230</span></p>
+<p><span>Chicken Egg Keema Roll</span><span>₹190</span></p>
+<p><span>Triple Combo Roll</span><span>₹230</span></p>
+<p><span>Chicken Seekh Kabab Roll (5 pcs)</span><span>₹160</span></p>
+<p><span>Chicken Seekh Kabab Roll (10 pcs)</span><span>₹210</span></p>
+<p><span>Mutton Seekh Kabab Roll</span><span>₹180 / ₹220</span></p>
+
+<strong>Veg Special Rolls</strong>
+<p><span>Veg Special Roll</span><span>₹200</span></p>
+<p><span>Paneer Malai Tikka Roll</span><span>₹230</span></p>
+<p><span>Garlic Paneer Roll</span><span>₹220</span></p>
+<p><span>Chilli Paneer Roll</span><span>₹200</span></p>
+<p><span>Chilli Mushroom Roll</span><span>₹200</span></p>
+<p><span>Veg Manchurian Roll</span><span>₹200</span></p>
+<p><span>Paneer Tikka Roll</span><span>₹200</span></p>
+
+<strong>Veg Rolls</strong>
+<p><span>Veg Steam Roll</span><span>₹140</span></p>
+<p><span>Paneer Roll</span><span>₹140</span></p>
+<p><span>Paneer Roll (Double)</span><span>₹190</span></p>
+<p><span>Paneer Potato Roll</span><span>₹180</span></p>
+<p><span>Paneer Soya Roll</span><span>₹190</span></p>
+<p><span>Paneer Bhurji Roll</span><span>₹180</span></p>
+<p><span>Veg Roll</span><span>₹100</span></p>
+<p><span>Veg Noodles Roll</span><span>₹100</span></p>
+
+<strong>Soya Rolls</strong>
+<p><span>Chilli Soya Roll</span><span>₹200</span></p>
+<p><span>Soya Lemon Roll</span><span>₹200</span></p>
+<p><span>Soya Tikka Roll</span><span>₹180</span></p>
+<p><span>Soya Keema Roll</span><span>₹180</span></p>
+<p><span>Soya Seekh Roll</span><span>₹180</span></p>
+<p><span>Soya Malai Tikka Roll</span><span>₹180</span></p>
+
+<strong>Rumali Rolls</strong>
+<p><span>Paneer Tikka Roll</span><span>₹190</span></p>
+<p><span>Paneer Malai Tikka Roll</span><span>₹220</span></p>
+<p><span>Mushroom Tikka Roll</span><span>₹190</span></p>
+<p><span>Masala Chaap Roll</span><span>₹170</span></p>
+<p><span>Chicken Tikka Roll</span><span>₹210</span></p>
+<p><span>Chicken Malai Tikka Roll</span><span>₹220</span></p>
+<p><span>Chicken Seekh Kabab Roll</span><span>₹170</span></p>
+<p><span>Mutton Seekh Kabab Roll</span><span>₹180</span></p>
+
+</div>
+
+<!-- BIRYANI -->
+<h2 class="section-title" id="biryani">🍛 Biryani & Combos</h2>
+<div class="menu-box">
+<p><span>Chicken Biryani</span><span>₹240</span></p>
+<p><span>Mutton Biryani</span><span>₹340</span></p>
+<p><span>Non-Veg Combo</span><span>₹325</span></p>
+<p><span>Special Combo</span><span>₹460</span></p>
+<p><span>Veg Combo</span><span>₹305</span></p>
+<p><span>Veg Special Combo</span><span>₹405</span></p>
+</div>
+
+<a href="https://wa.me/919811483672" class="whatsapp">💬</a>
+
+</body>
+</html>
